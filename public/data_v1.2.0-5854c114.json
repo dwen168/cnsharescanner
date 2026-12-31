@@ -57,13 +57,13 @@
       "top_n_portfolio": 5
     }
   },
-  "generated_at": "2026-12-31T07:44:28.531164+00:00",
+  "generated_at": "2026-12-31T11:26:20.849080+00:00",
   "data_lineage": "degraded",
   "trading_state": "medium_risk",
   "risk_level": "medium_risk",
   "warnings": [
     "大盘数据不足，部分大盘相对指标将被略过",
-    "检测到中度市场风险 (Waneye 得分 68, 威胁指数 11.4)，系统冻结新增仓，并下发减仓避险提示",
+    "检测到中度市场风险 (Waneye 得分 68, 威胁指数 11.5)，系统冻结新增仓，并下发减仓避险提示",
     "个股拉取出现部分缺失，失败数: 68/68，系统在降级数据源下运行",
     "个股数据拉取极少，但保留真实宏观/情绪数据运行"
   ],
@@ -72,611 +72,612 @@
     "score": 68,
     "sentiment": "偏多",
     "highlights": [
-      "A股2026年收官日低开高走呈普涨格局，深成指半日涨近1%，全市场近4600只个股上涨，沪深300ETF（510300）尾盘5分钟爆量成交近40亿元，护盘与跨年配置资金活跃。",
-      "宏观基本面呈现边际企稳与结构承压并存：12月制造业PMI微升至49.5，三大指数同步回升，6万亿化债收官节省地方利息超4000亿元，但供强需弱下价格及库存仍承压。",
-      "科技安全与资源品领涨盘面：AI催生网络攻防升级引爆信创与网络安全板块，华为算力集体拉升；美国15%精炼铜关税落地催化铜及稀土板块大涨，电池板块获主力资金净流入首位。",
-      "外部流动性显著收紧压制港股及贵金属：美联储释放加息信号且美债收益率年末定格“5时代”，金银遭遇抛售；港股恒生科技指数全年大跌近四成，IPO融资额被纳斯达克反超。"
+      "A股2026年全线飘红收官，沪指重返3600点上方，全年成交额超560万亿元，AI赛道成交最活跃。",
+      "全国人大表决通过《金融法》，证监会发布《证券市场先行赔付指导意见》及衍生品新规征求意见稿，资本市场法治与防风险体系升级。",
+      "1-11月电子信息制造业利润同比大增1.03倍、集成电路产量增长22.2%，但12月制造业PMI仅微升至49.5，供强需弱格局延续。",
+      "AI安全威胁催化网络安全与信创板块强势走高；铜矿供应扰动与中东地缘升级推动工业有色及国际油价大涨超4%-6%。",
+      "2027年汽车“国补”超预期且广东以旧换新元旦启动，对冲美国签署法案禁止中国汽车入美的外部利空；碧桂园暂停偿还部分境外债，地产化债承压。"
     ],
     "headlines": [
       {
-        "title": "午评：深成指半日涨近1%，全市场近4600只个股上涨",
-        "url": "https://finance.ifeng.com/c/special/7w3fQMcHQAK"
-      },
-      {
-        "title": "机构预计网络安全或成2027年投资主线 信息安全ETF嘉实（159613）同类规模领先",
-        "url": "https://www.cs.com.cn/tzjj/etf/2026/12/31/detail_2026123110063362.html"
-      },
-      {
-        "title": "2027网易经济学家年会",
-        "url": "https://money.163.com/special/2027naecwinter/"
-      },
-      {
-        "title": "腾讯新年全员信：所有核心业务开启新一轮创业腾讯总办表示，要让所有核心业务站在AI革命的最前线，开启新一轮创业。46分钟前",
-        "url": "https://www.yicai.com/news/103515300.html"
-      },
-      {
-        "title": "2026全球影像记忆：AI加速，未来已来",
-        "url": "https://photos.caixin.com/2026-12-31/102520864.html"
-      },
-      {
-        "title": "港股2026收官：IPO融资额遭纳斯达克反超，恒生科技指数大跌近四成纳斯达克三宗科技股巨额融资，让港交所失去IPO融资额冠军宝座。1小时前",
-        "url": "https://www.yicai.com/news/103515197.html"
-      },
-      {
-        "title": "多家手机厂商对中高端机型调价，降价幅度部分达千元国补退出后，多家手机厂商调整了部分中高端机型价格以承接换机需求。19分钟前",
-        "url": "https://www.yicai.com/news/103515356.html"
-      },
-      {
-        "title": "2026网易经济学家年会",
-        "url": "https://money.163.com/special/2026naecwinter/"
-      },
-      {
-        "title": "财经早知道｜人社部明确2027年工资发放要求",
-        "url": "https://finance.caixin.com/2026-12-31/102520766.html"
-      },
-      {
-        "title": "股价拉升！杭钢股份，大手笔加码算力",
-        "url": "https://www.stcn.com/article/detail/4403420.html"
-      },
-      {
-        "title": "腾讯年终发全员信 推进组织变革、投入AI",
-        "url": "https://www.caixin.com/2026-12-31/102520990.html"
-      },
-      {
-        "title": "京东物流推出“京小仓”一站式个人仓储服务 已率先落地北京",
-        "url": "https://finance.eastmoney.com/a/202612313969137827.html"
-      },
-      {
-        "title": "平陆运河通航超百天 通航过货量超538万吨",
-        "url": "https://www.stcn.com/article/detail/4403509.html"
-      },
-      {
-        "title": "辅助入侵爆发式增长，金融行业网络安全警报拉响，创业板金融科技ETF万家标的指数大涨近4%",
-        "url": "https://finance.eastmoney.com/a/202612313969135827.html"
-      },
-      {
-        "title": "国泰君安期货：美国铜关税落地，铜价的上涨能持续吗？",
-        "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-31/doc-inkfzcth4753398.shtml"
-      },
-      {
-        "title": "万家基金杨坤：长期重估提供方向 短期风格切换决定节奏",
-        "url": "https://www.cs.com.cn/sylm/jsbd/2026/12/01/detail_2026120110056004.html"
-      },
-      {
-        "title": "蓝黛科技完成董事增补 王忠祥当选董事长",
-        "url": "https://www.cs.com.cn/ssgs/01/2026/12/31/detail_2026123110063341.html"
-      },
-      {
-        "title": "邦彦技术，1分钟直线涨停！封单超70万手",
-        "url": "https://www.stcn.com/article/detail/4403311.html"
-      },
-      {
-        "title": "无息之重：应付账款如何成为中国企业的隐性杠杆",
-        "url": "https://opinion.caixin.com/2026-12-31/102520825.html"
-      },
-      {
-        "title": "从一代人的尝鲜到几代人的日常，肯德基餐厅里的消费变迁12-30 21:300评",
-        "url": "https://finance.ifeng.com/c/8zHjcaHnRnh"
-      },
-      {
-        "title": "当“确定性”本身被重新定价，现金为王成标配底仓｜2027世界向何处2小时前",
-        "url": "https://www.yicai.com/news/103515167.html"
-      },
-      {
-        "title": "大成基金：主动管理赋能ETF创新 以透明与专业助力资本市场发展",
-        "url": "https://www.cs.com.cn/tzjj/03/2026/12/30/detail_2026123010063241.html"
-      },
-      {
-        "title": "韩国央行等公共机构数千员工集会抗议搬迁计划",
-        "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzcth4745354.shtml"
-      },
-      {
-        "title": "越南媒体：中国快递业酝酿一场巨变",
-        "url": "https://original.ifeng.com/c/8zITIHWi8OT"
-      },
-      {
-        "title": "火线评论｜[回眸与展望] 挖存量拉动消费 反内卷决定去留",
-        "url": "https://opinion.caixin.com/2026-12-31/102520850.html"
-      },
-      {
-        "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。2025-11-03 14:49",
-        "url": "https://www.yicai.com/topic/102892546/"
-      },
-      {
-        "title": "96岁索罗斯安排身后事，第一步是撤掉自己的名字",
-        "url": "https://original.ifeng.com/c/8zIe9GaaMXO"
-      },
-      {
-        "title": "岁末多元需求集中释放 餐企抢抓跨年消费窗口",
-        "url": "https://www.stcn.com/article/detail/4402917.html"
-      },
-      {
-        "title": "商务部新闻发言人就调整对加拿大反歧视措施答记者问",
-        "url": "https://www.stcn.com/article/detail/4403398.html"
-      },
-      {
-        "title": "华为算力概念集体拉升！常山北明，直线涨停",
-        "url": "https://www.stcn.com/article/detail/4403312.html"
-      },
-      {
-        "title": "美尚生态一审判赔投资者14.92亿元 广发证券承担80%连带责任",
-        "url": "https://finance.sina.com.cn/stock/observe/2026-12-31/doc-inkfzcth4791969.shtml"
-      },
-      {
-        "title": "镧铈稀土去库存持续 高端牌号供给缺口已现 | 实探",
-        "url": "https://finance.eastmoney.com/a/202612313969119785.html"
-      },
-      {
-        "title": "马斯克称特斯拉Cybercab将允许携带宠物 乘客须负责保持车内清洁",
-        "url": "https://finance.eastmoney.com/a/202612313969137110.html"
-      },
-      {
-        "title": "12月统计局制造业PMI微升至49.5 供强需弱之下库存、价格加速下降",
-        "url": "https://economy.caixin.com/2026-12-31/102520818.html"
-      },
-      {
-        "title": "美国加息周期多以衰退收尾，机构给出三大指标判断本次是否软着陆",
-        "url": "https://finance.sina.com.cn/money/forex/forexroll/2026-12-31/doc-inkfzctk0366552.shtml"
-      },
-      {
-        "title": "中国诚通、中国国新：加力支持央企科技公司",
-        "url": "https://www.stcn.com/article/detail/4402923.html"
-      },
-      {
-        "title": "25年来头一遭！“全球资产定价之锚”年末料定格“5时代”",
-        "url": "https://finance.eastmoney.com/a/202612313969133419.html"
-      },
-      {
-        "title": "凤凰新媒体发布2026年三季度财报",
-        "url": "https://tech.ifeng.com/c/8xxInuzhfxW"
-      },
-      {
-        "title": "Palantir扩大与美国国防部的AI合作",
-        "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzcth4785430.shtml"
-      },
-      {
-        "title": "股市内参：总比别人领先一步",
-        "url": "http://money.163.com/"
-      },
-      {
-        "title": "市场预期的加息与联储预期的加息",
-        "url": "https://opinion.caixin.com/2026-12-31/102520998.html"
-      },
-      {
-        "title": "瑞银：新能源汽车补贴较预期慷慨 利好比亚迪股份等大众市场车企",
-        "url": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-31/doc-inkfzcth4728509.shtml"
-      },
-      {
-        "title": "万家基金杨坤：明年市场定价有望转向盈利和现金流",
-        "url": "https://www.cs.com.cn/sylm/jsbd/2026/12/01/detail_2026120110056007.html"
-      },
-      {
-        "title": "伊朗称霍尔木兹海峡附近13艘油轮起火",
-        "url": "https://finance.eastmoney.com/a/202612313969132812.html"
-      },
-      {
-        "title": "工、农、中、建、交、邮储，六大行集体公告12-31 09:580评",
-        "url": "https://finance.ifeng.com/c/8zIbxs1VB6h"
-      },
-      {
-        "title": "为什么是银联：从刷一张卡到说一句话12-29 16:000评",
-        "url": "https://finance.ifeng.com/c/8zFhXCImiPD"
-      },
-      {
-        "title": "光大期货1231热点追踪：精炼铜关税落地，铜价大涨是反转行情吗？",
-        "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-31/doc-inkfzctn0940669.shtml"
-      },
-      {
-        "title": "又一头部房企提示终止上市风险，股价加速下跌公司董事会正敦促管理层做好市值管理等工作。1小时前",
-        "url": "https://www.yicai.com/news/103515259.html"
-      },
-      {
-        "title": "2026网易经济学家年会夏季论坛",
-        "url": "https://money.163.com/special/2026naecsummer/"
-      },
-      {
-        "title": "审计关注4家银行科技金融“叫好不叫座” 两部门公布整改情况",
-        "url": "https://finance.caixin.com/2026-12-31/102520802.html"
-      },
-      {
-        "title": "浙商证券：歌礼制药-B维持“买入”评级 临床进展快速推进加速兑现",
-        "url": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-31/doc-inkfzctk0356551.shtml"
-      },
-      {
-        "title": "俄制S-400防空系统据称已被运离土耳其 克宫表态",
-        "url": "https://finance.eastmoney.com/a/202612313969137794.html"
-      },
-      {
-        "title": "PTA主力合约触及涨停",
-        "url": "https://finance.eastmoney.com/a/202612313969138213.html"
-      },
-      {
-        "title": "新浪美股2026年度盘点：狂热与审慎之间寻找新的平衡",
-        "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzcth4772001.shtml"
-      },
-      {
-        "title": "火线评论｜[回眸与展望] 2027，祝你平安而有尊严",
-        "url": "https://opinion.caixin.com/2026-12-31/102520536.html"
-      },
-      {
-        "title": "国泰君安期货：美联储年终交卷，加息仍是答案",
-        "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-31/doc-inkfzctn0955030.shtml"
-      },
-      {
-        "title": "宗馥莉最新发声：跌倒之处 正是蓄力再起的基石",
-        "url": "https://finance.eastmoney.com/a/202612313969137038.html"
-      },
-      {
-        "title": "12-31 07:58欧阳剑环 彭扬一颗咖啡豆的价值跃升一颗咖啡豆的价值跃升中国证券报记者近日在云南调研了解到，随着“咖啡全产业链创新集成应用场景”入选国家发展改革委等部门公布的我国首批136项标志性重大应用场景项目，云南咖啡正迎来全产业链价值跃升。云南将以标志性场景建设为牵引，在种业种植、精深加工等环节加速科技成果应用转化，向着全产业链2000亿元产值目标加速迈进。",
-        "url": "https://www.cs.com.cn/xwzx/01/2026/12/31/detail_2026123110063282.html"
-      },
-      {
-        "title": "法国总理：法国正面临前所未有的网络攻击",
-        "url": "https://www.stcn.com/article/detail/4403508.html"
-      },
-      {
-        "title": "英伟达拟向三星电机投资67.45亿美元，扩大基板产能",
-        "url": "https://finance.eastmoney.com/a/202612313969141580.html"
-      },
-      {
-        "title": "新能源汽车车船税调整影响几何",
-        "url": "https://www.stcn.com/article/detail/4403037.html"
-      },
-      {
-        "title": "法特迪IPO上会在即：凭借核心技术突破  筑牢半导体国产测试硬件底座",
-        "url": "https://www.cs.com.cn/ssgs/01/2026/11/30/detail_2026113010055727.html"
-      },
-      {
-        "title": "群智咨询：预计2030年全球DMS与OMS用CIS出货量增至约1亿颗",
-        "url": "https://finance.eastmoney.com/a/202612313969144998.html"
-      },
-      {
-        "title": "“政协委员与台胞一日行”之一丨台湾00后：来了，就是深圳人12-23 08:580评",
-        "url": "https://finance.ifeng.com/c/8z5Xnee9ueq"
-      },
-      {
-        "title": "光大期货1231热点追踪：2026期货成绩单 哪些品种做对了？",
-        "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-31/doc-inkfzctn0940398.shtml"
-      },
-      {
-        "title": "为何不必担忧全球债务灾难",
-        "url": "https://opinion.caixin.com/2026-12-31/102520788.html"
-      },
-      {
-        "title": "信息安全板块走强 信创ETF华夏（562570）连续4个交易日获资金净流入",
-        "url": "https://www.cs.com.cn/tzjj/etf/2026/12/31/detail_2026123110063363.html"
-      },
-      {
-        "title": "T早报｜华为预计2026年销售收入破万亿元；美团外卖、淘宝闪购被罚款；市场监管总局规范外卖平台补贴",
-        "url": "https://www.caixin.com/2026-12-31/102520783.html"
-      },
-      {
-        "title": "火线评论｜[回眸与展望] AI驱动冰与火 A股跌宕又一年",
-        "url": "https://opinion.caixin.com/2026-12-31/102520552.html"
-      },
-      {
-        "title": "王江平：“AI+制造”推动制造业运营模式变革",
-        "url": "https://www.cs.com.cn/xwzx/01/2026/12/31/detail_2026123110063296.html"
-      },
-      {
-        "title": "产融链动赋能先进制造——2026先进制造业投资大会聚焦发展新课题",
-        "url": "https://www.cs.com.cn/xwzx/01/2026/12/31/detail_2026123110063275.html"
-      },
-      {
-        "title": "洛阳钼业超120万手封单涨停！计算机、有色金属板块拉升",
-        "url": "https://www.stcn.com/article/detail/4403518.html"
-      },
-      {
-        "title": "美联储深夜发声，黄金再遭抛售，白银在劫难逃",
-        "url": "https://original.ifeng.com/c/8zIRttCZgPE"
+        "title": "ST信安：在抗量子密码迁移项目方面尚未形成规模化收入 占前三季度营收比例不足1%",
+        "url": "https://finance.eastmoney.com/a/202612313969327473.html"
       },
       {
         "title": "AI攻击银企直联，风险如何应对",
         "url": "https://opinion.caixin.com/2026-12-31/102520806.html"
       },
       {
-        "title": "电池板块主力净流入居行业首位！2026收官日延续强势，电池ETF永赢（158019）盘中涨超2.13%",
-        "url": "https://finance.eastmoney.com/a/202612313969138066.html"
-      },
-      {
-        "title": "签字就得担责 独董这碗饭越来越不好端了",
-        "url": "https://www.cs.com.cn/esg/2026/12/07/detail_2026120710056937.html"
-      },
-      {
-        "title": "凤凰鉴保官 | “好医保”评测04-29 22:060评",
-        "url": "https://biz.ifeng.com/c/special/8sj9KUhlrXs"
-      },
-      {
-        "title": "突然直线拉升！永泰能源，紧急宣布大额回购",
-        "url": "https://www.stcn.com/article/detail/4403267.html"
-      },
-      {
-        "title": "人形机器人租赁价格“跳水”：日租金从万元跌至300 有人“每月亏”",
-        "url": "https://finance.eastmoney.com/a/202612313969111335.html"
-      },
-      {
-        "title": "第一财经总编辑对话蔡司光学中国杨晓光：精密制造与视觉健康第一财经《两说》节目迎来全新一季，本季由战略合作伙伴新一代梅赛德斯-奔驰S级轿车联合呈现。本季节目围绕创新与品质两大核心命题展开。5小时前",
-        "url": "https://m.yicai.com/topic/103499139"
-      },
-      {
-        "title": "微容科技IPO注册获批 将于深交所创业板上市",
-        "url": "https://www.cs.com.cn/ssgs/01/2026/12/09/detail_2026120910057819.html"
-      },
-      {
-        "title": "“巨无霸”IPO再现、港股投入增加，投行人走过了怎样的2026年？龙头券商受益科创板跟投，外资券商继续深耕港股。20分钟前",
-        "url": "https://www.yicai.com/news/103515353.html"
-      },
-      {
-        "title": "马斯克母亲怒批《纽约时报》：“充满恶意且不诚实”",
-        "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzcte8922176.shtml"
-      },
-      {
-        "title": "逃避“七十大寿”？撕掉“老年”的标签",
-        "url": "https://opinion.caixin.com/2026-12-31/102520855.html"
-      },
-      {
-        "title": "二手房交易占比过半 卖旧买新置换链条待打通",
-        "url": "https://www.stcn.com/article/detail/4402927.html"
-      },
-      {
-        "title": "晓数点丨2027年财经日历请查收！多图收藏>>23分钟前",
-        "url": "https://www.yicai.com/news/103515365.html"
-      },
-      {
-        "title": "一年365港元、CAR-T保额150万港元，“港惠保”瞄准自费药缺口港惠保覆盖73项指定药物，以及6款CAR-T疗法药物。1小时前",
-        "url": "https://www.yicai.com/news/103515156.html"
-      },
-      {
-        "title": "事关加息，美联储凌晨释放重磅信号",
-        "url": "https://original.ifeng.com/c/8zISNUttq24"
-      },
-      {
-        "title": "国内商品期货收盘 主力合约大面积飘红",
-        "url": "https://finance.eastmoney.com/a/202612313969144715.html"
-      },
-      {
-        "title": "易方达基金：首批主动ETF平稳开局 考验投研与运营真功夫",
-        "url": "https://www.cs.com.cn/tzjj/01/2026/12/30/detail_2026123010063244.html"
-      },
-      {
-        "title": "美袭古巴前数十新账号在博彩市场精准押注 特朗普签署法案禁止多种投注",
-        "url": "https://international.caixin.com/2026-12-31/102520999.html"
-      },
-      {
-        "title": "港铁车站发现可疑行李箱 日籍留学生涉嫌炸弹恐吓被捕(含视频)",
-        "url": "https://china.caixin.com/2026-12-31/102520775.html"
-      },
-      {
-        "title": "​AlphaGold刘仁刚：黄金投资应兼顾Alpha与Beta收益",
-        "url": "https://www.cs.com.cn/ssgs/01/2026/12/30/detail_2026123010063204.html"
-      },
-      {
-        "title": "重点城市楼市暖意浓 房企冲刺“翘尾”窗口",
-        "url": "https://www.stcn.com/article/detail/4402926.html"
-      },
-      {
-        "title": "第三方支付加紧防范AI攻击，多地密集收到监管风险提示12-31 13:290评",
-        "url": "https://finance.ifeng.com/c/8zIqMRQP735"
-      },
-      {
-        "title": "AI来了，技术与工作流在哪里相遇",
-        "url": "https://opinion.caixin.com/2026-12-31/102520848.html"
-      },
-      {
-        "title": "盘前点金｜研判主题机会 挖掘潜力个股每日盘前，为您抢先捕捉关键讯息（①最新券商观点；②高关注题材；③财经要闻重点；④潜力标的挖掘），助您从容开启交易日！01-07 10:02",
-        "url": "https://www.yicai.com/topic/102990833/"
-      },
-      {
-        "title": "网传腾讯“陆军”向“海军”开炮？已有相关论文撤稿AI开始给论文查账了2小时前",
-        "url": "https://www.yicai.com/news/103515160.html"
-      },
-      {
-        "title": "韩媒三年驻华记者反思:“我曾严重低估中国”",
-        "url": "https://original.ifeng.com/c/8zIkgCXjWVM"
-      },
-      {
-        "title": "快讯：PTA主力合约触及涨停",
-        "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-31/doc-inkfzcth4782414.shtml"
-      },
-      {
-        "title": "规模登顶 我国光伏产业迎来转型拐点",
-        "url": "https://finance.eastmoney.com/a/202612313969132356.html"
-      },
-      {
-        "title": "360与金蝶深化战略合作 共筑AI时代企业安全防线",
-        "url": "https://www.cs.com.cn/ssgs/01/2026/12/30/detail_2026123010063249.html"
-      },
-      {
-        "title": "6万亿化债收官：地方省4000多亿利息 助力隐性债务清零",
-        "url": "https://finance.eastmoney.com/a/202612313969112089.html"
-      },
-      {
-        "title": "尹艳林：让资金链跟随创新链产业链走",
-        "url": "https://www.cs.com.cn/xwzx/01/2026/12/31/detail_2026123110063295.html"
-      },
-      {
-        "title": "天津普林PCB电机定子项目正式获批立项",
-        "url": "https://www.cs.com.cn/ssgs/01/2026/12/31/detail_2026123110063371.html"
-      },
-      {
-        "title": "台达电子创始人兼荣誉董事长郑崇华逝世",
-        "url": "https://finance.eastmoney.com/a/202612313969142629.html"
-      },
-      {
-        "title": "新加坡部长称医疗保健行业成为网络攻击的重点领域",
-        "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzctn0943074.shtml"
-      },
-      {
-        "title": "积极信号！12月PMI三大指数回升",
-        "url": "https://www.stcn.com/article/detail/4403634.html"
-      },
-      {
-        "title": "今日开盘：两市双双低开 沪指跌幅0.15%",
-        "url": "https://finance.caixin.com/2026-12-31/102520800.html"
-      },
-      {
-        "title": "中金：2027年家电国补托底内需 推荐海尔智家及海信家电等",
-        "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-31/doc-inkfzcte8882414.shtml"
-      },
-      {
-        "title": "网络安全板块强势 多家公司回应业务关联度",
-        "url": "https://www.stcn.com/article/detail/4403542.html"
-      },
-      {
-        "title": "惠理集团张征：大类资产配置要从“分散资产”转向“分散风险”",
-        "url": "https://www.cs.com.cn/ssgs/01/2026/12/30/detail_2026123010063238.html"
-      },
-      {
-        "title": "视线｜采访谭秦东的20个小时",
-        "url": "https://photos.caixin.com/2026-12-31/102520943.html"
-      },
-      {
-        "title": "新浪国际财经2026年度盘点：地缘、通胀与AI是三大主线",
-        "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzcth4751595.shtml"
-      },
-      {
-        "title": "机器人包下一段产线 “新工友”需先过稳定关",
-        "url": "https://www.stcn.com/article/detail/4402912.html"
-      },
-      {
-        "title": "金价势创2013年以来最差年度表现 地缘冲突及加息带来双重打击",
-        "url": "https://finance.sina.com.cn/roll/2026-12-31/doc-inkfzctk0396859.shtml"
-      },
-      {
-        "title": "日经：中国剧播进191国，中国车连续6个月泰国称王",
-        "url": "https://original.ifeng.com/c/8zItLWunKIB"
-      },
-      {
-        "title": "美高筑“硅”墙“算”幕 难避产业链反噬",
-        "url": "https://www.stcn.com/article/detail/4402916.html"
+        "title": "44万亿保险资产迎变局！告别规模竞赛，转向价值创造",
+        "url": "https://www.stcn.com/article/detail/4404375.html"
       },
       {
         "title": "上市股份行盈利分化 前四家净利润占比攀升",
         "url": "https://www.stcn.com/article/detail/4403635.html"
       },
       {
-        "title": "《愤怒的小鸟》回归首日吸引440万用户",
-        "url": "https://finance.eastmoney.com/a/202612313969145028.html"
+        "title": "为什么是银联：从刷一张卡到说一句话12-29 16:000评",
+        "url": "https://finance.ifeng.com/c/8zFhXCImiPD"
+      },
+      {
+        "title": "外商独资办医试点两年多，多家外资医院开门在即",
+        "url": "https://www.caixin.com/2026-12-31/102520987.html"
+      },
+      {
+        "title": "股市内参：总比别人领先一步",
+        "url": "http://money.163.com/"
+      },
+      {
+        "title": "审计关注4家银行科技金融“叫好不叫座” 两部门公布整改情况",
+        "url": "https://finance.caixin.com/2026-12-31/102520802.html"
       },
       {
         "title": "铜矿供应扰动催化板块走强 工业有色ETF万家（560860）涨超4%",
         "url": "https://www.cs.com.cn/tzjj/etf/2026/12/31/detail_2026123110063364.html"
       },
       {
-        "title": "预测2027：谷歌或将收购Instinct",
-        "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzctn0980437.shtml"
+        "title": "2027年预测：谷歌将收购Instinct",
+        "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqih0882580.shtml"
       },
       {
-        "title": "给金条办一场68天的“双11”，中国黄金看到了什么？40分钟前",
-        "url": "https://www.yicai.com/news/103515317.html"
+        "title": "跨界股拿下2026年涨幅榜冠军 AI赛道股成交最活跃",
+        "url": "https://www.stcn.com/article/detail/4404325.html"
       },
       {
-        "title": "视频大模型密集迭代 差距缩小竞争拐点隐现",
-        "url": "https://www.stcn.com/article/detail/4402915.html"
+        "title": "A股2026年收官，40股翻倍！688485，涨幅第一！",
+        "url": "https://www.stcn.com/article/detail/4404133.html"
       },
       {
-        "title": "特朗普签署行政令，终止卢旺达和南非贸易优惠地位",
-        "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzctn0948901.shtml"
+        "title": "微容科技IPO注册获批 将于深交所创业板上市",
+        "url": "https://www.cs.com.cn/ssgs/01/2026/12/09/detail_2026120910057819.html"
       },
       {
-        "title": "12月份PMI三大指数回升",
-        "url": "https://www.stcn.com/article/detail/4403423.html"
+        "title": "睿远基金：秉承价值投资理念 以党建引领公司高质量发展",
+        "url": "https://www.cs.com.cn/tzjj/03/2026/12/31/detail_2026123110063405.html"
+      },
+      {
+        "title": "工信部：1—11月份集成电路产量5508亿块 同比增长22.2%",
+        "url": "https://finance.eastmoney.com/a/202612313969322957.html"
+      },
+      {
+        "title": "无息之重：应付账款如何成为中国企业的隐性杠杆",
+        "url": "https://opinion.caixin.com/2026-12-31/102520825.html"
+      },
+      {
+        "title": "工信部：1—11月份规模以上电子信息制造业实现利润总额12762亿元 同比增长1.03倍",
+        "url": "https://finance.eastmoney.com/a/202612313969322634.html"
+      },
+      {
+        "title": "深交所完善LOF相关安排 助力基金市场平稳健康发展",
+        "url": "https://finance.eastmoney.com/a/202612313969336559.html"
+      },
+      {
+        "title": "*ST东珠：股票终止上市 1月8日摘牌",
+        "url": "https://finance.eastmoney.com/a/202612313969328813.html"
+      },
+      {
+        "title": "特朗普正考虑重启对伊朗的大规模军事打击 美国安高层意见不一",
+        "url": "https://international.caixin.com/2026-12-31/102521076.html"
+      },
+      {
+        "title": "从一颗青梅到一日美食 溜溜梅旗下爱开食首创“美食工场”新品类",
+        "url": "https://www.cs.com.cn/ssgs/01/2026/12/31/detail_2026123110063432.html"
+      },
+      {
+        "title": "美国国家安全局建议紧急更换最易受AI攻击的加密方式",
+        "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqih0910658.shtml"
+      },
+      {
+        "title": "12-31 07:58欧阳剑环 彭扬一颗咖啡豆的价值跃升一颗咖啡豆的价值跃升中国证券报记者近日在云南调研了解到，随着“咖啡全产业链创新集成应用场景”入选国家发展改革委等部门公布的我国首批136项标志性重大应用场景项目，云南咖啡正迎来全产业链价值跃升。云南将以标志性场景建设为牵引，在种业种植、精深加工等环节加速科技成果应用转化，向着全产业链2000亿元产值目标加速迈进。",
+        "url": "https://www.cs.com.cn/xwzx/01/2026/12/31/detail_2026123110063282.html"
+      },
+      {
+        "title": "全国人大常委会会议表决通过金融法",
+        "url": "https://www.stcn.com/article/detail/4403698.html"
+      },
+      {
+        "title": "澳大利亚连锁超市Woolworths因网络攻击损失销售额10亿澳元",
+        "url": "https://www.caixin.com/2026-12-31/102521057.html"
+      },
+      {
+        "title": "上交所向宁波中百下发问询函",
+        "url": "https://finance.eastmoney.com/a/202612313969333612.html"
+      },
+      {
+        "title": "晚间公告丨12月31日这些公告有看头以下是第一财经对一些重要公告的汇总，供投资者参考。22分钟前",
+        "url": "https://www.yicai.com/news/103515898.html"
+      },
+      {
+        "title": "英特尔CEO谈及可能收购一家初创公司，以扭转CPU业务颓势",
+        "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqie0304090.shtml"
+      },
+      {
+        "title": "新加坡总理黄循财警告网络威胁日益严峻 明年经济增长恐放缓",
+        "url": "https://finance.eastmoney.com/a/202612313969333748.html"
+      },
+      {
+        "title": "盘前点金｜研判主题机会 挖掘潜力个股每日盘前，为您抢先捕捉关键讯息（①最新券商观点；②高关注题材；③财经要闻重点；④潜力标的挖掘），助您从容开启交易日！01-07 10:02",
+        "url": "https://www.yicai.com/topic/102990833/"
+      },
+      {
+        "title": "三部金融领域重要法律完成制定修改12-31 15:140评",
+        "url": "https://finance.ifeng.com/c/8zJ3rY1nOZP"
+      },
+      {
+        "title": "美袭古巴前数十新账号在博彩市场精准押注 特朗普签署法案禁止多种投注",
+        "url": "https://international.caixin.com/2026-12-31/102520999.html"
+      },
+      {
+        "title": "倍轻松扣非连续四年亏损，销售费用率近6成、市值蒸发超9成 马学军资金占用与操纵股价处罚叠加",
+        "url": "https://finance.sina.com.cn/stock/observe/2026-12-31/doc-inkfzqhy8853950.shtml"
+      },
+      {
+        "title": "晓数点｜一图回顾2026年A股大事记第一财经带你回顾2026年那些刷屏的A股大事记>>1小时前",
+        "url": "https://www.yicai.com/news/103515761.html"
+      },
+      {
+        "title": "今日开盘：两市双双低开 沪指跌幅0.15%",
+        "url": "https://finance.caixin.com/2026-12-31/102520800.html"
+      },
+      {
+        "title": "上海多措并举做好元旦期间交通保障：加密轨交公交班次，约谈平台强化运力重点强化巡游车、网约车营运秩序巡查，严格查处议价、拒载、绕道和非法客运等行为。36分钟前",
+        "url": "https://www.yicai.com/news/103515871.html"
+      },
+      {
+        "title": "凤凰鉴保官 | “好医保”评测04-29 22:060评",
+        "url": "https://biz.ifeng.com/c/special/8sj9KUhlrXs"
+      },
+      {
+        "title": "Anthropic CEO达里奥・阿莫代伊：安全是“最高优先级”",
+        "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqhy8854702.shtml"
+      },
+      {
+        "title": "华润微：拟公开挂牌转让控股子公司润新微33.25%股权",
+        "url": "https://finance.eastmoney.com/a/202612313969331842.html"
+      },
+      {
+        "title": "2027网易经济学家年会",
+        "url": "https://money.163.com/special/2027naecwinter/"
+      },
+      {
+        "title": "外交部：人工智能不是少数国家和企业的专属 其红利应由全人类共享",
+        "url": "https://www.stcn.com/article/detail/4403755.html"
+      },
+      {
+        "title": "2026收官，全线飘红！1小时前",
+        "url": "https://www.yicai.com/news/103515811.html"
+      },
+      {
+        "title": "市场预期的加息与联储预期的加息",
+        "url": "https://opinion.caixin.com/2026-12-31/102520998.html"
+      },
+      {
+        "title": "天津普林PCB电机定子项目正式获批立项",
+        "url": "https://www.cs.com.cn/ssgs/01/2026/12/31/detail_2026123110063371.html"
+      },
+      {
+        "title": "002607，连续7个跌停",
+        "url": "https://finance.ifeng.com/c/8zJ2vLTJ8wt"
+      },
+      {
+        "title": "九方智投携手第一财经举办《首席策略荟》年终私享会：解码2027投资新方向2小时前",
+        "url": "https://www.yicai.com/news/103515448.html"
+      },
+      {
+        "title": "中国铝业：控股股东及其一致行动人权益变动触及1%刻度",
+        "url": "https://finance.eastmoney.com/a/202612313969322852.html"
+      },
+      {
+        "title": "阿斯利康：自免新药在中国获批用于治疗中重度系统性红斑狼疮 | 药财局",
+        "url": "https://finance.sina.com.cn/china/2026-12-31/doc-inkfzqie0343692.shtml"
+      },
+      {
+        "title": "2026全球影像记忆：AI加速，未来已来",
+        "url": "https://photos.caixin.com/2026-12-31/102520864.html"
+      },
+      {
+        "title": "龙虎榜丨机构今日买入这25股，卖出科达利1.63亿元共49只个股出现了机构的身影。1小时前",
+        "url": "https://www.yicai.com/news/103515802.html"
+      },
+      {
+        "title": "全国政协举行新年茶话会 习近平发表重要讲话",
+        "url": "https://www.stcn.com/article/detail/4404164.html"
+      },
+      {
+        "title": "不断加强民生保障、增进民生福祉！张国清调研民生工作不断加强民生保障、增进民生福祉，让广大市民群众有更多获得感、幸福感、安全感。1分钟前",
+        "url": "https://www.yicai.com/news/103515900.html"
+      },
+      {
+        "title": "2027元旦档新片票房破2亿元",
+        "url": "https://finance.eastmoney.com/a/202612313969328792.html"
+      },
+      {
+        "title": "2027年广东汽车以旧换新工作自1月1日起启动",
+        "url": "https://finance.eastmoney.com/a/202612313969336937.html"
+      },
+      {
+        "title": "蒸馏事件后，SpaceX切断员工访问Anthropic Claude的权限",
+        "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqih0902443.shtml"
+      },
+      {
+        "title": "财政部：2026年1—11月国有企业利润总额38346.0亿元 同比增长1.4%",
+        "url": "https://www.stcn.com/article/detail/4404149.html"
+      },
+      {
+        "title": "德媒：特朗普焊死大门那天，欧洲人排队走进中国汽车课堂",
+        "url": "https://finance.ifeng.com/c/8zIzJWi7hdE"
+      },
+      {
+        "title": "亿田智能：子公司10亿元算力中心项目建设合同终止",
+        "url": "https://finance.eastmoney.com/a/202612313969334995.html"
+      },
+      {
+        "title": "深交所：2027年全力维护市场平稳运行",
+        "url": "https://www.stcn.com/article/detail/4404188.html"
+      },
+      {
+        "title": "两部门公布《自动进口许可管理货物目录（2027年）》",
+        "url": "https://finance.eastmoney.com/a/202612313969333887.html"
+      },
+      {
+        "title": "万家基金杨坤：长期重估提供方向 短期风格切换决定节奏",
+        "url": "https://www.cs.com.cn/sylm/jsbd/2026/12/01/detail_2026120110056004.html"
+      },
+      {
+        "title": "2027年1月5日起中国内地航线燃油附加费下调",
+        "url": "https://www.cs.com.cn/xwzx/01/2026/12/31/detail_2026123110063442.html"
+      },
+      {
+        "title": "第一财经总编辑对话蔡司光学中国杨晓光：精密制造与视觉健康第一财经《两说》节目迎来全新一季，本季由战略合作伙伴新一代梅赛德斯-奔驰S级轿车联合呈现。本季节目围绕创新与品质两大核心命题展开。9小时前",
+        "url": "https://m.yicai.com/topic/103499139"
+      },
+      {
+        "title": "600857，筹划重大资产重组！今日股价涨停",
+        "url": "https://finance.sina.com.cn/stock/s/2026-12-31/doc-inkfzqhy8887925.shtml"
+      },
+      {
+        "title": "长存控股科创板IPO因财报更新中止审核",
+        "url": "https://www.stcn.com/article/detail/4404271.html"
+      },
+      {
+        "title": "“政协委员与台胞一日行”之一丨台湾00后：来了，就是深圳人12-23 08:580评",
+        "url": "https://finance.ifeng.com/c/8z5Xnee9ueq"
+      },
+      {
+        "title": "美出口管制法案损人害己",
+        "url": "https://www.stcn.com/article/detail/4403691.html"
+      },
+      {
+        "title": "凤凰新媒体发布2026年三季度财报",
+        "url": "https://tech.ifeng.com/c/8xxInuzhfxW"
+      },
+      {
+        "title": "国家电投集团与广东省揭阳市政府签署战略合作协议",
+        "url": "https://finance.eastmoney.com/a/202612313969326251.html"
+      },
+      {
+        "title": "第三方支付牌照被监管密集注销 6家违规机构合计被罚3000万元",
+        "url": "https://finance.caixin.com/2026-12-31/102521002.html"
+      },
+      {
+        "title": "法特迪IPO上会在即：凭借核心技术突破  筑牢半导体国产测试硬件底座",
+        "url": "https://www.cs.com.cn/ssgs/01/2026/11/30/detail_2026113010055727.html"
+      },
+      {
+        "title": "Coinbase称存款漏洞导致8750万美元公司资金损失",
+        "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqie0323923.shtml"
+      },
+      {
+        "title": "全球最大镍生产国印尼面临限产艰难抉择",
+        "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqie0300534.shtml"
+      },
+      {
+        "title": "网络安全板块强势 多家公司回应业务关联度",
+        "url": "https://www.stcn.com/article/detail/4403542.html"
+      },
+      {
+        "title": "太赫兹传感器初创公司Teradar拿下军方与制造业订单",
+        "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqhy8853077.shtml"
+      },
+      {
+        "title": "多地合同制教师遭长期欠薪 凸显地方财政吃紧(含视频)",
+        "url": "https://www.caixin.com/2026-12-31/102520853.html"
+      },
+      {
+        "title": "机构预计网络安全或成2027年投资主线 信息安全ETF嘉实（159613）同类规模领先",
+        "url": "https://www.cs.com.cn/tzjj/etf/2026/12/31/detail_2026123110063362.html"
+      },
+      {
+        "title": "A股收官：三大指数集体上扬，沪指重返3600点上方",
+        "url": "https://finance.ifeng.com/c/special/7w3fQMcHQAK"
+      },
+      {
+        "title": "深耕“投”与“顾”  广发基金在“慢变量”中积累复利",
+        "url": "https://www.cs.com.cn/tzjj/03/2026/12/31/detail_2026123110063395.html"
+      },
+      {
+        "title": "2026年A股成交总额超560万亿元",
+        "url": "https://www.stcn.com/article/detail/4404309.html"
+      },
+      {
+        "title": "中国证监会发布《证券市场先行赔付指导意见》",
+        "url": "https://finance.eastmoney.com/a/202612313969325318.html"
+      },
+      {
+        "title": "我试图追踪保险公司的AI债务持仓，但并不容易",
+        "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqia4708375.shtml"
+      },
+      {
+        "title": "临门一脚又收回：精实测控 优艾智合港股IPO双双中止 2026年港股IPO折戟8单 中金三单在列",
+        "url": "https://finance.sina.com.cn/stock/observe/2026-12-31/doc-inkfzqia4738401.shtml"
+      },
+      {
+        "title": "2027年元旦档新片票房破2亿元",
+        "url": "https://www.stcn.com/article/detail/4404352.html"
+      },
+      {
+        "title": "360与金蝶深化战略合作 共筑AI时代企业安全防线",
+        "url": "https://www.cs.com.cn/ssgs/01/2026/12/30/detail_2026123010063249.html"
+      },
+      {
+        "title": "中际旭创贡献7成以上营收，迈时光电IPO募资补短板",
+        "url": "https://finance.sina.com.cn/stock/s/2026-12-31/doc-inkfzqie0319633.shtml"
+      },
+      {
+        "title": "AI来了，技术与工作流在哪里相遇",
+        "url": "https://opinion.caixin.com/2026-12-31/102520848.html"
+      },
+      {
+        "title": "人事观察｜56岁罗成升任重庆副市长",
+        "url": "https://china.caixin.com/2026-12-31/102521067.html"
+      },
+      {
+        "title": "视线｜采访谭秦东的20个小时",
+        "url": "https://photos.caixin.com/2026-12-31/102520943.html"
+      },
+      {
+        "title": "国际油价持续走高 美油、布油均涨超6%",
+        "url": "https://www.stcn.com/article/detail/4404298.html"
+      },
+      {
+        "title": "俄罗斯与乌克兰再次互换350名被扣押人员",
+        "url": "https://finance.eastmoney.com/a/202612313969334860.html"
+      },
+      {
+        "title": "逃避“七十大寿”？撕掉“老年”的标签",
+        "url": "https://opinion.caixin.com/2026-12-31/102520855.html"
+      },
+      {
+        "title": "新易盛两个月回购超8亿元",
+        "url": "https://www.stcn.com/article/detail/4404354.html"
+      },
+      {
+        "title": "美媒称特朗普考虑对伊朗发动新打击",
+        "url": "https://finance.eastmoney.com/a/202612313969330046.html"
+      },
+      {
+        "title": "C宇隆首日涨330.57%，四机构上榜龙虎榜",
+        "url": "https://www.stcn.com/article/detail/4404074.html"
+      },
+      {
+        "title": "蓝黛科技完成董事增补 王忠祥当选董事长",
+        "url": "https://www.cs.com.cn/ssgs/01/2026/12/31/detail_2026123110063341.html"
+      },
+      {
+        "title": "2030年上海世博区域将集聚50家国际组织目前世博区域的国际经济组织数量，占浦东50%以上，占上海的25%。1小时前",
+        "url": "https://www.yicai.com/news/103515633.html"
+      },
+      {
+        "title": "信息安全板块走强 信创ETF华夏（562570）连续4个交易日获资金净流入",
+        "url": "https://www.cs.com.cn/tzjj/etf/2026/12/31/detail_2026123110063363.html"
+      },
+      {
+        "title": "鞍石生物IPO状态变更为已问询",
+        "url": "https://finance.sina.com.cn/cj/article/2026-12-31/doc-inkfzqia4683176.shtml"
       },
       {
         "title": "eVTOL越变越大 低空经济从追风口到炼内功",
         "url": "https://www.cs.com.cn/ssgs/01/2026/12/08/detail_2026120810057232.html"
       },
       {
-        "title": "美国精炼铜关税正式落地，自明年1月1日起加征15%关税12-31 12:010评",
-        "url": "https://finance.ifeng.com/c/8zIlXzdh6T2"
+        "title": "002960，一口气收购4家公司！业绩连年下滑",
+        "url": "https://finance.sina.com.cn/stock/s/2026-12-31/doc-inkfzqia4740650.shtml"
       },
       {
-        "title": "沪深300ETF华泰柏瑞（510300）尾盘爆量 5分钟内成交近40亿",
-        "url": "https://finance.eastmoney.com/a/202612313969140253.html"
+        "title": "全世界都在等中国出牌：这张牌叫关键矿产",
+        "url": "https://original.ifeng.com/c/8zJ0HxkabUD"
       },
       {
-        "title": "多地合同制教师遭长期欠薪 凸显地方财政吃紧",
-        "url": "https://www.caixin.com/2026-12-31/102520853.html"
+        "title": "万家基金杨坤：明年市场定价有望转向盈利和现金流",
+        "url": "https://www.cs.com.cn/sylm/jsbd/2026/12/01/detail_2026120110056007.html"
       },
       {
-        "title": "东吴证券：三一国际维持“买入”评级 光伏制造业务全面冻结",
-        "url": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-31/doc-inkfzcte8883811.shtml"
+        "title": "王江平：“AI+制造”推动制造业运营模式变革",
+        "url": "https://www.cs.com.cn/xwzx/01/2026/12/31/detail_2026123110063296.html"
       },
       {
-        "title": "北京：探索支持高校、科研院所和新型研发机构入区开展保税研发",
-        "url": "https://finance.eastmoney.com/a/202612313969144876.html"
+        "title": "碧桂园：暂停偿还部分境外债务",
+        "url": "https://finance.eastmoney.com/a/202612313969333588.html"
+      },
+      {
+        "title": "香港金融管理局通过贴现窗口向银行提供45.8亿港元贷款",
+        "url": "https://finance.eastmoney.com/a/202612313969327646.html"
+      },
+      {
+        "title": "OpenAI的Jalapeño芯片正在成为现实",
+        "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqie0336424.shtml"
+      },
+      {
+        "title": "大赚90%！2026年公募冠军出炉，易方达杨宗昌两只基金包揽冠亚军",
+        "url": "https://www.stcn.com/article/detail/4403924.html"
+      },
+      {
+        "title": "一块比车厘子还贵的中国红薯，被韩国人抢上热搜",
+        "url": "https://original.ifeng.com/c/8zJ3fTkc8H8"
+      },
+      {
+        "title": "5G行业专网超8万个，业内建言推动5G与AI双向赋能持续升级网络能力，分类拓展应用场景，聚力繁荣产业生态。1小时前",
+        "url": "https://www.yicai.com/news/103515814.html"
+      },
+      {
+        "title": "对冲基金创四年来最差业绩 下半年行情反转拖累走势",
+        "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqih0897309.shtml"
+      },
+      {
+        "title": "尹艳林：让资金链跟随创新链产业链走",
+        "url": "https://www.cs.com.cn/xwzx/01/2026/12/31/detail_2026123110063295.html"
+      },
+      {
+        "title": "以行动践行责任 广发基金入选人民网“2026人民企业社会责任案例”1小时前",
+        "url": "https://www.yicai.com/news/103515741.html"
+      },
+      {
+        "title": "交通银行“为民办实事”专题片《银龄之后有乐龄》12-31 15:510评",
+        "url": "https://finance.ifeng.com/c/8zIyn4ilLCu"
+      },
+      {
+        "title": "好盈科技IPO状态变更为已问询",
+        "url": "https://finance.sina.com.cn/cj/article/2026-12-31/doc-inkfzqih0889766.shtml"
+      },
+      {
+        "title": "油电差价，正推动新能源重卡放量与乘用车不同，重卡是典型的生产资料，购车决策最终要回到运营账本。13分钟前",
+        "url": "https://www.yicai.com/news/103515901.html"
+      },
+      {
+        "title": "中国证监会就《证券公司衍生品交易业务管理规定（征求意见稿）》公开征求意见",
+        "url": "https://www.stcn.com/article/detail/4403880.html"
+      },
+      {
+        "title": "为何不必担忧全球债务灾难",
+        "url": "https://opinion.caixin.com/2026-12-31/102520788.html"
+      },
+      {
+        "title": "签字就得担责 独董这碗饭越来越不好端了",
+        "url": "https://www.cs.com.cn/esg/2026/12/07/detail_2026120710056937.html"
+      },
+      {
+        "title": "2026网易经济学家年会",
+        "url": "https://money.163.com/special/2026naecwinter/"
+      },
+      {
+        "title": "蔚来ES9完成第5万辆新车交付，博世智能驾控中国区销售额首破百亿｜一周车闻自主品牌在50万元级市场酣战持续。9分钟前",
+        "url": "https://www.yicai.com/news/103515919.html"
+      },
+      {
+        "title": "从一代人的尝鲜到几代人的日常，肯德基餐厅里的消费变迁12-30 21:300评",
+        "url": "https://finance.ifeng.com/c/8zHjcaHnRnh"
+      },
+      {
+        "title": "2026网易经济学家年会夏季论坛",
+        "url": "https://money.163.com/special/2026naecsummer/"
+      },
+      {
+        "title": "特朗普签署法案禁止中国汽车进入美国市场，中方：强烈不满，坚决反对",
+        "url": "https://finance.ifeng.com/c/8zIxoNUsQk1"
+      },
+      {
+        "title": "火线评论｜[回眸与展望] 挖存量拉动消费 反内卷决定去留",
+        "url": "https://opinion.caixin.com/2026-12-31/102520850.html"
+      },
+      {
+        "title": "报道称美国正考虑对伊朗发动新一轮打击，油价上涨5%",
+        "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqhy8880793.shtml"
+      },
+      {
+        "title": "2027年汽车“国补”政策超预期 能否明显提振车市？",
+        "url": "https://www.caixin.com/2026-12-31/102521062.html"
+      },
+      {
+        "title": "韩媒三年驻华记者反思:“我曾严重低估中国”",
+        "url": "https://original.ifeng.com/c/8zIkgCXjWVM"
+      },
+      {
+        "title": "12月统计局制造业PMI微升至49.5 供强需弱之下库存、价格加速下降",
+        "url": "https://economy.caixin.com/2026-12-31/102520818.html"
+      },
+      {
+        "title": "证监会：明确支持、鼓励实施先行赔付",
+        "url": "https://finance.eastmoney.com/a/202612313969327553.html"
+      },
+      {
+        "title": "易方达基金：首批主动ETF平稳开局 考验投研与运营真功夫",
+        "url": "https://www.cs.com.cn/tzjj/01/2026/12/30/detail_2026123010063244.html"
+      },
+      {
+        "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。2025-11-03 14:49",
+        "url": "https://www.yicai.com/topic/102892546/"
       }
     ],
     "risks": [
       {
-        "title": "美联储维持加息立场与美债收益率破5%引发的全球流动性紧缩",
+        "title": "中东地缘冲突升级与输入性通胀风险",
+        "impact": "High",
+        "likelihood": "Medium",
+        "mitigation": "适度配置上游油气及有色金属资产进行对冲，降低高耗能中下游制造敞口。"
+      },
+      {
+        "title": "宏观内需偏弱与企业隐性杠杆风险",
         "impact": "High",
         "likelihood": "High",
-        "mitigation": "严控对海外利率敏感的高估值成长股及港股科技仓位，提高红利资产与现金类资产底仓比例。"
+        "mitigation": "12月制造业PMI仍在49.5荣枯线下，叠加地方财政吃紧与企业应付账款高企，优选现金流充沛、应收账款周转快的行业龙头。"
       },
       {
-        "title": "国内有效需求不足、地方财政吃紧与企业应付账款隐性杠杆压力",
+        "title": "中美贸易及科技限制加码",
         "impact": "High",
-        "likelihood": "Medium",
-        "mitigation": "精选自由现金流充沛、应收账款周转健康且受益于中央财政国补及化债链条的龙头企业。"
+        "likelihood": "High",
+        "mitigation": "规避高度依赖美国市场的汽车及出口链标的，转向国产替代及内需政策受益方向。"
       },
       {
-        "title": "房地产尾部信用出清与上市公司退市风险蔓延",
+        "title": "业绩暴雷、退市出清及伪概念炒作回调风险",
         "impact": "Medium",
         "likelihood": "High",
-        "mitigation": "坚决回避存在面值或财务退市风险的出险房企及相关债权暴露较高的中小金融机构。"
+        "mitigation": "远离ST股、连续亏损、资金占用及合同终止类标的，严控题材股仓位，重视年报预告披露窗口。"
       },
       {
-        "title": "地缘政治冲突（中东油轮遇袭）与美国关税贸易壁垒升级",
-        "impact": "High",
-        "likelihood": "Medium",
-        "mitigation": "通过配置上游有色资源及国产自主可控科技（信创、半导体测试硬件）对冲供应链与输入性通胀风险。"
-      },
-      {
-        "title": "资本市场压实中介责任与金融机构AI网络安全事件风险",
+        "title": "房企境外债违约与香港短期流动性波动",
         "impact": "Medium",
         "likelihood": "Medium",
-        "mitigation": "规避历史投行执业瑕疵较多、存在重大诉讼赔偿隐患的券商标的，关注风控合规记录优良的头部机构。"
+        "mitigation": "回避高杠杆民营房企股债，密切跟踪港股流动性及港元拆息变化。"
       }
     ],
     "opportunities": [
       {
-        "title": "逢低布局网络安全、信创及国产算力主线",
+        "title": "逢低布局网络安全与信创ETF及AI安全核心龙头",
         "timeframe": "medium-term",
-        "description": "AI引发的金融及政企网络攻击频发形成刚性采购需求，叠加央企资本加码科技与华为算力放量，行业景气度有望贯穿2027年。"
+        "description": "全球AI网络攻击频发催化安全刚需，资金连续净流入信创ETF，具备跨年主线逻辑。"
       },
       {
-        "title": "把握铜关税落地及资源供给扰动下的工业有色弹性机会",
+        "title": "配置铜铝等工业有色与战略矿产上游标的",
         "timeframe": "short-term",
-        "description": "美国精炼铜15%关税生效叠加矿端扰动与稀土去库缺口，短期推升工业金属价格中枢，头部矿企具备强业绩弹性。"
+        "description": "铜矿供应扰动、印尼镍限产预期及关键矿产博弈共振，板块放量走强且具备通胀对冲属性。"
       },
       {
-        "title": "配置政策托底明确的家电国补受益龙头及新能源车电池链",
+        "title": "聚焦高景气电子信息与AI算力硬件龙头",
         "timeframe": "medium-term",
-        "description": "2027年家电国补托底内需且新能源车补贴超预期，电池板块获主力资金抢筹，具备盈利确定性与现金流优势。"
+        "description": "1-11月电子制造业利润翻倍、集成电路产量高增，叠加龙头大手笔回购，业绩确定性突出。"
       },
       {
-        "title": "关注AI转型核心互联网平台及商保扩容受益创新药企",
-        "timeframe": "long-term",
-        "description": "腾讯全面推进AI战略与组织变革夯实长期护城河；港惠保等商保机制扩容叠加临床进展催化创新药估值修复。"
+        "title": "关注“国补”受益汽车龙头及元旦出行消费修复",
+        "timeframe": "short-term",
+        "description": "2027年汽车以旧换新政策超预期落地，叠加航线燃油附加费下调与元旦档票房破2亿，提振短期景气。"
       }
     ],
     "defensive": [
       {
-        "title": "增配宽基核心指数与国有大行等高确定性红利底仓",
-        "timeframe": "medium-term",
-        "description": "美债“5时代”重定价全球风险偏好，沪深300ETF尾盘巨量资金介入显示大资金托底意愿，现金流稳健资产可有效平抑波动。"
+        "title": "增配头部股份行、大型险企及宽基红利资产作为底仓",
+        "timeframe": "long-term",
+        "description": "《金融法》落地与险资转向价值创造强化头部金融股估值韧性，对冲PMI偏弱与外部地缘波动。"
       },
       {
-        "title": "减持或回避高杠杆房企、贵金属及合规涉诉券商敞口",
+        "title": "配置大型油气资源股对冲地缘与油价飙升风险",
         "timeframe": "short-term",
-        "description": "美联储鹰派加息信号持续压制金银价格；尾部房企退市风险加速暴露，中介连带赔偿案例压制涉事券商盈利预期。"
+        "description": "美伊紧张局势推升美油、布油大涨超6%，高股息上游油气龙头兼具防御与涨价弹性。"
       }
     ]
   },
   "macro": {
     "yield_trend": 0.028,
-    "aud_trend": -0.0394,
+    "aud_trend": -0.0525,
     "summary": "宏观十年期收益率与人民币汇率宽幅震荡，宏观面流动性对A股市场整体影响中性。"
   },
   "sectors": [],
